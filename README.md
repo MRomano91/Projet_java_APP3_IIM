@@ -201,7 +201,7 @@ Aucune dépendance externe requise (JDK 25)
 
 ### Compilation
 
-**Status** : ✅ Succès (23 fichiers .class générés)
+**Status** : Succès (23 fichiers .class générés)
 
 ```bash
 javac -encoding UTF-8 -cp "src/main/java;src/main/resources" -d target/classes -sourcepath src/main/java src/main/java/Main.java
@@ -227,18 +227,18 @@ Une suite complète de tests unitaires s'exécute au démarrage :
 
 ## Statut du Projet
 
-### ✅ Implémenté
-- ✅ Architecture OOP complète avec hiérarchie d'utilisateurs
-- ✅ Chargement et filtrage des données CSV
-- ✅ Système de jetons avec engagement/libération
-- ✅ Système d'évaluations avec votes utiles
-- ✅ Tests officiels publiables par testeurs
-- ✅ Gestion administrateur (bloquer/modérer)
-- ✅ Interface console multi-utilisateur
-- ✅ Compte Admin pré-enregistré
-- ✅ Mode Invité (guest)
-- ✅ Compilation sans erreurs (23 .class files)
-- ✅ Tests unitaires (100% réussi)
+### Implémenté
+- Architecture OOP complète avec hiérarchie d'utilisateurs
+- Chargement et filtrage des données CSV
+- Système de jetons avec engagement/libération
+- Système d'évaluations avec votes utiles
+- Tests officiels publiables par testeurs
+- Gestion administrateur (bloquer/modérer)
+- Interface console multi-utilisateur
+- Compte Admin pré-enregistré
+- Mode Invité (guest)
+- Compilation sans erreurs (23 .class files)
+- Tests unitaires (100% réussi)
 
 ### Notes de développement
 - **Compilation** : Java 25 avec UTF-8

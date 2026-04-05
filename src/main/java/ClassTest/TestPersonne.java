@@ -67,7 +67,7 @@ public class TestPersonne {
         testeur.afficherInfos();
         System.out.println("Informations affichées");
         
-        System.out.println("\n✅ Testeur: TOUS LES TESTS RÉUSSIS");
+        System.out.println("\nTesteur: TOUS LES TESTS RÉUSSIS");
     }
     
     public static void testAdministrateur() {
